@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choix des Indicateurs</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    body {
+        background-color: #f8f9fa;
+    }
+    .navbar {
+        background-color: #80d0ff;
+    }
+    .navbar-brand, .navbar-text {
+        color: #fff !important;
+        font-weight: bold;
+        font-size: 1.1rem;
+    }
+    .navbar-text {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    .navbar img {
+        height: 40px;
+    }
+    h1 {
+        margin: 40px 0;
+        font-weight: bold;
+        color: #333;
+    }
+    .indicator {
+        padding: 20px;
+        margin-bottom: 30px;
+        background-color: #fff;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .indicator img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+    .indicator p {
+        text-align: justify;
+        color: #555;
+    }
+</style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+      <a class="navbar-brand" href="index.html">Tableau de bord IPS</a>
+      <div class="d-flex gap-4">
+        <a class="nav-link" href="choixindic.html">Pourquoi ces indicateurs ?</a>
+        <a class="nav-link" href="analyse_indicateur.html">Petite Analyse</a>
+      </div>
+      <div class="navbar-text d-flex align-items-center">
+        Soufiane Derouich - Amr Noubir
+        <img src="logo.png"alt="Logo Polytech">
+      </div>
+  
+    </div>
+  </nav>
+  
+
+  <div class="container mt-5">
+    <h1 class="text-center mb-4">Explication du choix des indicateurs</h1>
+
+    <div class="card mb-4">
+      <div class="card-header">Comparaison IPS PUBLIC/PRIVÉ</div>
+      <div class="card-body">
+        <p>L’IPS est un indicateur des résultats de l'élève. Plus il est élevé, plus les élèves sont susceptibles d’avoir de meilleurs résultats. Comparer les établissements publics et privés permet de vérifier s’il existe une différence de niveau scolaire selon le milieu social des élèves.</p>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-header">Ville avec l’IPS le plus élevé et le plus faible</div>
+      <div class="card-body">
+        <p>Évaluer les inégalités territoriales et l'accès aux ressources éducatives. Une ville avec un fort IPS a souvent plus de moyens et équipements à disposition qu’une ville avec un IPS bas.</p>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-header">Pourcentage des écoles ayant un IPS supérieur à X</div>
+      <div class="card-body">
+        <p>Analyse des inégalités de répartition sociale. Un faible pourcentage d’écoles avec un IPS élevé indique qu’une minorité d'établissements accueille les élèves les plus favorisés. Cela permet aussi de mesurer les politiques favorisant la mixité sociale.</p>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-header">Moyenne des IPS</div>
+      <div class="card-body">
+        <p>Donne une vision globale du niveau socio-économique des élèves d’un territoire. Cette moyenne justifie l’emploi de mesures ciblées pour améliorer les conditions éducatives.</p>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-header">Relation entre l’IPS et l’effectif des élèves par école</div>
+      <div class="card-body">
+        <p>Permet d’analyser l’impact de l’effectif sur la réussite scolaire. Un effectif réduit favorise souvent un meilleur accompagnement, et donc de meilleurs résultats.</p>
+      </div>
+    </div>
+
+    <div class="card mb-4">
+      <div class="card-header">Carte interactive de l’IPS sur le territoire français</div>
+      <div class="card-body">
+        <p>Identifie les disparités géographiques en matière d’IPS. Elle met en évidence les différences entre grandes métropoles, banlieues et zones rurales, et sensibilise aux inégalités scolaires.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="text-center mt-5 mb-3">
+    <a href="index.html" class="btn btn-primary">Retour au Dashboard</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+Pour une lecture du jeu de données il est situé dans le dossier data.

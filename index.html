@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tableau de bord IPS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/Tom32i/Fluid-Meter/dist/fluid-meter.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.heat/dist/leaflet-heat.js"></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid d-flex justify-content-between align-items-center">
+      
+      <!-- Gauche : Titre -->
+      <a class="navbar-brand" href="index.html">Tableau de bord IPS</a>
+      <div class="d-flex gap-4">
+        <a class="nav-link" href="choixindic.html">Pourquoi ces indicateurs ?</a>
+        <a class="nav-link" href="analyse_indicateur.html">Petite Analyse</a>
+      </div>
+  
+      <div class="navbar-text d-flex align-items-center">
+        Soufiane Derouich - Amr Noubir
+        <img src="logo.png" alt="Logo Polytech">
+      </div>
+  
+    </div>
+  </nav>
+  
+
+  <div class="container mt-4">
+    <div class="row mb-4">
+      <div class="col-md-6">
+        <input id="csv" type="file" accept=".csv" class="form-control mb-3">
+      </div>
+      <div class="col-md-6">
+        <button id="loadBtn" class="btn btn-primary w-100">Charger le fichier CSV</button>
+      </div>
+    </div>
+
+    <h1 class="text-center">IPS des établissements scolaires</h1>
+<p class="text-center text-muted" style="font-size: 0.9rem; max-width: 800px; margin: 10px auto;">
+  L'<strong>Indice de Position Sociale (IPS)</strong> mesure le contexte social des élèves d'un établissement. Plus l'IPS est élevé, plus les élèves proviennent de milieux socio-économiques favorisés, ce qui peut influer sur la réussite scolaire.
+</p>
+
+
+    <div id="indicateurs" style="display: none;">
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+            <div id="chart" style="width: 100%; height: 400px;"></div>
+            <p class="legend-text mt-2 text-center">Comparaison des moyennes des IPS entre Public et Privé</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+            <div id="histogramme-container" style="width: 100%; height: 400px;"></div>
+            <p class="legend-text mt-2 text-center">Départements avec l'IPS moyen le plus élevé et le plus faible</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow text-center">
+            <div id="seuil-container">
+              <label for="threshold">Seuil IPS : <span id="threshold-value">75</span></label>
+              <input id="threshold" type="range" min="45" max="185" value="75" class="custom-range">
+            </div>
+            <div id="fluid-meter" style="width: 100%; height: 300px; margin: 0 auto;"></div>
+            <p class="legend-text mt-2">Pourcentage des écoles ayant un IPS supérieur au seuil choisi</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+            <div id="heatmap-container" style="width: 100%; height: 400px;"></div>
+            <p class="legend-text mt-2 text-center">Répartition géographique des IPS moyens par département</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+            <div id="nuage-de-points-container" style="width: 100%; height: 400px;"></div>
+            <p class="legend-text mt-2 text-center">Relation entre l'IPS et les effectifs des élèves</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card p-3 shadow">
+            <div id="gauge-container" style="width: 100%; height: 400px;"></div>
+            <p class="legend-text mt-2 text-center">Moyenne générale des IPS</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js-fluid-meter.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

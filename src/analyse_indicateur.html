@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analyse des Indicateurs</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .navbar {
+            background-color: #80d0ff;
+        }
+        .navbar-brand, .navbar-text {
+            color: #fff !important;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .navbar-text {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .navbar img {
+            height: 40px;
+        }
+        h1 {
+            margin: 40px 0;
+            font-weight: bold;
+            color: #333;
+        }
+        .indicator {
+            padding: 20px;
+            margin-bottom: 30px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .indicator img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .indicator p {
+            text-align: justify;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar harmonisée -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Dashboard IPS</a>
+            <div class="navbar-nav mx-auto">
+                <a class="nav-link mx-3" href="choixindic.html">Pourquoi ces indicateurs ?</a>
+                <a class="nav-link mx-3" href="analyse_indicateur.html">Petite Analyse</a>
+            </div>
+            <div class="navbar-text">
+                Soufiane Derouich - Amr Noubir
+                <img src="logo.png" alt="Logo Polytech">
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h1 class="text-center">Analyse des Indicateurs</h1>
+
+        <div class="row">
+            <div class="col-md-6">
+                <div class="indicator">
+                    <h4 class="text-center mb-3">Comparaison IPS Public/Privé</h4>
+                    <img src="IPS_public_prive.png" alt="Comparaison IPS Public/Privé">
+                    <p>
+                        Analyse : L'IPS moyen des établissements publics est d’environ 100, celui des établissements privés de 115.
+                        Cet écart de 15 points révèle une différence notable dans le profil socio-économique des élèves,
+                        bien que sans séparation radicale. Cela suggère que les établissements privés accueillent globalement des élèves issus de milieux légèrement plus favorisés.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="indicator">
+                    <h4 class="text-center mb-3">Écoles avec un IPS supérieur à 120</h4>
+                    <img src="seuil_ips.png" alt="Pourcentage IPS supérieur à 120">
+                    <p>
+                        Analyse : Seulement 15% des établissements présentent un IPS supérieur à 120, soulignant ainsi une minorité d'établissements favorisés.
+                        Il aurait été intéressant de localiser ces établissements : sont-ils majoritaires en zones urbaines favorisées ou rurales ?
+                        Cette donnée invite à réfléchir sur les politiques de mixité sociale et la réduction des disparités territoriales.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
